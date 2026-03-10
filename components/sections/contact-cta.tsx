@@ -5,19 +5,19 @@ const contactLinks = [
   {
     icon: MessageCircle,
     label: "WhatsApp",
-    href: "https://wa.me/244900000000",
+    href: "https://wa.me/244900000000?text=Olá! Gostaria de saber mais sobre os seus serviços.",
     color: "bg-green-600 hover:bg-green-700",
   },
   {
     icon: Instagram,
     label: "Instagram",
-    href: "https://instagram.com/isaiasms",
+    href: "https://instagram.com/imcriative",
     color: "bg-pink-600 hover:bg-pink-700",
   },
   {
     icon: Mail,
     label: "Email",
-    href: "mailto:contato@isaiasms.com",
+    href: "mailto:contato@imcriative.com",
     color: "bg-primary hover:bg-primary/90",
   },
 ]

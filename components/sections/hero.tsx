@@ -3,12 +3,22 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Play } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 export function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background with gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-secondary/30" />
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <Image
+          src="/hero-bg.jpg"
+          alt="Creative studio workspace"
+          fill
+          className="object-cover"
+          priority
+        />
+        <div className="absolute inset-0 bg-background/85" />
+      </div>
       
       {/* Decorative elements */}
       <div className="absolute top-1/4 right-1/4 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
@@ -19,7 +29,7 @@ export function HeroSection() {
           {/* Tagline */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/50 border border-border mb-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Play size={14} className="text-primary" />
-            <span className="text-sm text-muted-foreground">Designer Gráfico & Videomaker em Luanda</span>
+            <span className="text-sm text-muted-foreground">Designer Gráfico & Videomaker em Huambo</span>
           </div>
           
           {/* Main Headline */}
@@ -31,7 +41,7 @@ export function HeroSection() {
           
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300 text-pretty">
-            Designer gráfico e videomaker especializado em identidade visual, design para redes sociais e edição de vídeo profissional.
+            Designer gráfico e videomaker em Huambo especializado em identidade visual, design para redes sociais e edição de vídeo.
           </p>
           
           {/* CTA Buttons */}
@@ -43,7 +53,7 @@ export function HeroSection() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="border-border text-foreground hover:bg-secondary hover:text-foreground">
-              <a href="https://wa.me/244900000000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/244900000000?text=Olá! Gostaria de saber mais sobre os seus serviços." target="_blank" rel="noopener noreferrer">
                 Falar no WhatsApp
               </a>
             </Button>

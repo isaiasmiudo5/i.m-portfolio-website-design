@@ -2,11 +2,12 @@ import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { ContactCtaSection } from "@/components/sections/contact-cta"
 import { Palette, Video, Camera, Share2, Sparkles } from "lucide-react"
+import Image from "next/image"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Sobre | Isaias M Studio",
-  description: "Conheça Isaías, designer gráfico e videomaker em Luanda, Angola. Transformando ideias em design impactante e vídeos profissionais.",
+  title: "Sobre | I.M CRIATIVE",
+  description: "Conheça Isaías, designer gráfico e videomaker em Huambo, Angola. Transformando ideias em design impactante e vídeos profissionais.",
 }
 
 const skills = [
@@ -43,7 +44,13 @@ export default function SobrePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             {/* Image */}
             <div className="relative">
-              <div className="aspect-[3/4] bg-secondary rounded-lg overflow-hidden">
+              <div className="aspect-[3/4] bg-secondary rounded-lg overflow-hidden relative">
+                <Image
+                  src="/about-profile.jpg"
+                  alt="Isaías - Designer Gráfico e Videomaker"
+                  fill
+                  className="object-cover"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent" />
                 <div className="absolute bottom-8 left-8">
                   <div className="w-16 h-16 rounded-full bg-primary flex items-center justify-center">
@@ -72,7 +79,7 @@ export default function SobrePage() {
                   que representa a essência de cada cliente.
                 </p>
                 <p className="text-pretty">
-                  Baseado em Luanda, Angola, tenho o privilégio de trabalhar com clientes locais e 
+                  Baseado em Huambo, Angola, tenho o privilégio de trabalhar com clientes locais e 
                   internacionais, sempre buscando entregar resultados que superem expectativas e 
                   ajudem a construir marcas memoráveis.
                 </p>

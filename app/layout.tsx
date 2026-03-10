@@ -14,10 +14,10 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'Isaias M Studio | Designer Gráfico & Videomaker em Luanda',
-  description: 'Designer gráfico e videomaker em Luanda especializado em identidade visual, design para redes sociais e edição de vídeo. Transformando ideias em design e vídeo que destacam marcas.',
+  title: 'I.M CRIATIVE | Designer Gráfico & Videomaker em Huambo',
+  description: 'Designer gráfico e videomaker em Huambo especializado em identidade visual, design para redes sociais e edição de vídeo. Transformando ideias em design e vídeo que destacam marcas.',
   generator: 'v0.app',
-  keywords: ['designer gráfico', 'videomaker', 'Luanda', 'Angola', 'identidade visual', 'edição de vídeo', 'design para redes sociais'],
+  keywords: ['designer gráfico', 'videomaker', 'Huambo', 'Angola', 'identidade visual', 'edição de vídeo', 'design para redes sociais', 'I.M CRIATIVE'],
   icons: {
     icon: [
       {

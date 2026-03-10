@@ -1,15 +1,22 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 export function AboutPreviewSection() {
   return (
     <section className="py-24 bg-card">
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          {/* Image placeholder */}
+          {/* Profile Image */}
           <div className="relative">
-            <div className="aspect-[4/5] bg-secondary rounded-lg overflow-hidden">
+            <div className="aspect-[4/5] bg-secondary rounded-lg overflow-hidden relative">
+              <Image
+                src="/about-profile.jpg"
+                alt="Isaías - Designer Gráfico e Videomaker"
+                fill
+                className="object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
                 <div className="flex items-center gap-3">
@@ -18,7 +25,7 @@ export function AboutPreviewSection() {
                   </div>
                   <div>
                     <p className="text-foreground font-semibold">Isaías</p>
-                    <p className="text-muted-foreground text-sm">Luanda, Angola</p>
+                    <p className="text-muted-foreground text-sm">Huambo, Angola</p>
                   </div>
                 </div>
               </div>
@@ -34,7 +41,7 @@ export function AboutPreviewSection() {
               Olá, eu sou Isaías
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              Designer gráfico e videomaker baseado em Luanda, Angola. Ajudo marcas e empresas a se destacarem através de design criativo e vídeos profissionais que captam atenção e fortalecem a presença digital.
+              Designer gráfico e videomaker baseado em Huambo, Angola. Ajudo marcas e empresas a se destacarem através de design criativo e vídeos profissionais que captam atenção e fortalecem a presença digital.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-8 text-pretty">
               Com foco em qualidade e criatividade, meu objetivo é transformar ideias em soluções visuais impactantes que comunicam a essência de cada marca.

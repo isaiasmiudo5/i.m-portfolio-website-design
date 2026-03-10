@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 import { useState } from "react"
 
 const categories = ["Todos", "Logos", "Flyers", "Social Media", "Vídeos"]
@@ -92,8 +93,13 @@ export function PortfolioPreviewSection() {
               key={project.id}
               className="group relative aspect-[4/3] bg-secondary rounded-lg overflow-hidden cursor-pointer"
             >
-              {/* Placeholder for image */}
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary" />
+              {/* Project Image */}
+              <Image
+                src={project.image}
+                alt={project.title}
+                fill
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
               
               {/* Overlay */}
               <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-6">

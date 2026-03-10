@@ -5,6 +5,7 @@ import { Footer } from "@/components/footer"
 import { ContactCtaSection } from "@/components/sections/contact-cta"
 import { useState } from "react"
 import { X } from "lucide-react"
+import Image from "next/image"
 
 const categories = [
   { id: "all", name: "Todos" },
@@ -18,8 +19,9 @@ const projects = [
     id: 1,
     title: "Identidade Visual Café Aurora",
     category: "logos",
-    description: "Criação completa de identidade visual para cafeteria premium em Luanda.",
+    description: "Criação completa de identidade visual para cafeteria premium em Huambo.",
     tags: ["Logo", "Branding", "Papelaria"],
+    image: "/portfolio/project-1.jpg",
   },
   {
     id: 2,
@@ -27,13 +29,15 @@ const projects = [
     category: "design",
     description: "Design de conteúdo para redes sociais e materiais digitais.",
     tags: ["Social Media", "Banners", "Posts"],
+    image: "/portfolio/project-2.jpg",
   },
   {
     id: 3,
     title: "Flyer Festival de Música",
     category: "design",
-    description: "Design de flyer e cartazes para evento musical em Luanda.",
+    description: "Design de flyer e cartazes para evento musical em Huambo.",
     tags: ["Flyer", "Cartaz", "Evento"],
+    image: "/portfolio/project-3.jpg",
   },
   {
     id: 4,
@@ -41,6 +45,7 @@ const projects = [
     category: "videos",
     description: "Edição de vídeo promocional para loja de moda feminina.",
     tags: ["Edição", "Promocional", "Moda"],
+    image: "/portfolio/project-4.jpg",
   },
   {
     id: 5,
@@ -48,6 +53,7 @@ const projects = [
     category: "logos",
     description: "Desenvolvimento de marca e identidade visual completa.",
     tags: ["Logo", "Menu", "Embalagem"],
+    image: "/portfolio/project-5.jpg",
   },
   {
     id: 6,
@@ -55,6 +61,7 @@ const projects = [
     category: "design",
     description: "Criação de conteúdo visual para marca de fitness.",
     tags: ["Stories", "Posts", "Reels"],
+    image: "/portfolio/project-6.jpg",
   },
   {
     id: 7,
@@ -62,6 +69,7 @@ const projects = [
     category: "videos",
     description: "Animação e motion design para startup de tecnologia.",
     tags: ["Motion", "Animação", "Intro"],
+    image: "/portfolio/project-7.jpg",
   },
   {
     id: 8,
@@ -69,6 +77,7 @@ const projects = [
     category: "logos",
     description: "Design de logo moderna e dinâmica para academia.",
     tags: ["Logo", "Fitness", "Branding"],
+    image: "/portfolio/project-8.jpg",
   },
   {
     id: 9,
@@ -76,6 +85,7 @@ const projects = [
     category: "design",
     description: "Design de posts e stories para clínica médica.",
     tags: ["Social Media", "Saúde", "Posts"],
+    image: "/portfolio/project-9.jpg",
   },
   {
     id: 10,
@@ -83,6 +93,7 @@ const projects = [
     category: "videos",
     description: "Produção e edição de vídeo institucional.",
     tags: ["Corporativo", "Institucional", "Edição"],
+    image: "/portfolio/project-10.jpg",
   },
   {
     id: 11,
@@ -90,6 +101,7 @@ const projects = [
     category: "logos",
     description: "Branding completo para boutique de moda.",
     tags: ["Logo", "Etiquetas", "Sacolas"],
+    image: "/portfolio/project-11.jpg",
   },
   {
     id: 12,
@@ -97,6 +109,7 @@ const projects = [
     category: "design",
     description: "Design de cartaz e materiais para festival de comida.",
     tags: ["Cartaz", "Flyer", "Menu"],
+    image: "/portfolio/project-12.jpg",
   },
 ]
 
@@ -156,8 +169,13 @@ export default function PortfolioPage() {
                 onClick={() => setSelectedProject(project)}
                 className="group relative aspect-[4/3] bg-secondary rounded-lg overflow-hidden cursor-pointer"
               >
-                {/* Placeholder gradient */}
-                <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary to-primary/10" />
+                {/* Project Image */}
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
                 
                 {/* Hover Overlay */}
                 <div className="absolute inset-0 bg-background/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
@@ -214,9 +232,14 @@ export default function PortfolioPage() {
             
             {/* Modal Content */}
             <div className="p-6">
-              {/* Project Image Placeholder */}
-              <div className="aspect-video bg-secondary rounded-lg mb-6 overflow-hidden">
-                <div className="w-full h-full bg-gradient-to-br from-primary/20 via-secondary to-primary/10" />
+              {/* Project Image */}
+              <div className="aspect-video bg-secondary rounded-lg mb-6 overflow-hidden relative">
+                <Image
+                  src={selectedProject.image}
+                  alt={selectedProject.title}
+                  fill
+                  className="object-cover"
+                />
               </div>
               
               {/* Description */}

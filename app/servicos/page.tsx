@@ -3,12 +3,12 @@ import { Footer } from "@/components/footer"
 import { ContactCtaSection } from "@/components/sections/contact-cta"
 import { Button } from "@/components/ui/button"
 import { Palette, Video, Camera, Share2, Check, ArrowRight } from "lucide-react"
-import Link from "next/link"
+import Image from "next/image"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Serviços | Isaias M Studio",
-  description: "Serviços de design gráfico, edição de vídeo, filmagem e social media design em Luanda, Angola.",
+  title: "Serviços | I.M CRIATIVE",
+  description: "Serviços de design gráfico, edição de vídeo, filmagem e social media design em Huambo, Angola.",
 }
 
 const services = [
@@ -16,6 +16,7 @@ const services = [
     icon: Palette,
     title: "Design Gráfico",
     description: "Criação de materiais visuais profissionais para empresas e marcas. Desde identidades visuais completas até peças individuais de comunicação.",
+    image: "/services/design.jpg",
     features: [
       "Criação de flyers e cartazes",
       "Design de cartões de visita",
@@ -28,6 +29,7 @@ const services = [
     icon: Video,
     title: "Edição de Vídeo",
     description: "Produção e edição de vídeos criativos para redes sociais e publicidade. Transformo footage bruto em conteúdo profissional e envolvente.",
+    image: "/services/video.jpg",
     features: [
       "Edição profissional de vídeos",
       "Correção de cor e grading",
@@ -40,6 +42,7 @@ const services = [
     icon: Camera,
     title: "Filmagem",
     description: "Captação de imagens para conteúdo digital e projetos audiovisuais. Equipamento profissional para resultados de alta qualidade.",
+    image: "/services/filming.jpg",
     features: [
       "Vídeos promocionais",
       "Cobertura de eventos",
@@ -52,6 +55,7 @@ const services = [
     icon: Share2,
     title: "Social Media Design",
     description: "Criação de conteúdo visual estratégico para redes sociais. Design que engaja e converte seguidores em clientes.",
+    image: "/services/social.jpg",
     features: [
       "Posts para Instagram e Facebook",
       "Design de Stories e Reels",
@@ -95,12 +99,14 @@ export default function ServicosPage() {
               >
                 {/* Image/Visual Side */}
                 <div className={`relative ${index % 2 === 1 ? "lg:order-2" : ""}`}>
-                  <div className="aspect-[4/3] bg-secondary rounded-lg overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-secondary to-primary/10 flex items-center justify-center">
-                      <div className="w-24 h-24 rounded-full bg-primary/20 flex items-center justify-center">
-                        <service.icon className="w-12 h-12 text-primary" />
-                      </div>
-                    </div>
+                  <div className="aspect-[4/3] bg-secondary rounded-lg overflow-hidden relative">
+                    <Image
+                      src={service.image}
+                      alt={service.title}
+                      fill
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-br from-background/20 to-transparent" />
                   </div>
                   {/* Decorative border */}
                   <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-primary/30 rounded-lg -z-10" />
@@ -133,7 +139,7 @@ export default function ServicosPage() {
                   </ul>
                   
                   <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90 group">
-                    <a href="https://wa.me/244900000000" target="_blank" rel="noopener noreferrer">
+                    <a href="https://wa.me/244900000000?text=Olá! Gostaria de solicitar um orçamento." target="_blank" rel="noopener noreferrer">
                       Solicitar orçamento
                       <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                     </a>

@@ -21,7 +21,7 @@ export function Navbar() {
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <Link href="/" className="text-xl font-serif font-bold text-foreground">
-            Isaias M <span className="text-primary">Studio</span>
+            I.M <span className="text-primary">CRIATIVE</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -36,7 +36,7 @@ export function Navbar() {
               </Link>
             ))}
             <Button asChild size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90">
-              <a href="https://wa.me/244900000000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/244900000000?text=Olá! Gostaria de saber mais sobre os seus serviços." target="_blank" rel="noopener noreferrer">
                 WhatsApp
               </a>
             </Button>
@@ -67,7 +67,7 @@ export function Navbar() {
                 </Link>
               ))}
               <Button asChild size="sm" className="w-fit bg-primary text-primary-foreground hover:bg-primary/90">
-                <a href="https://wa.me/244900000000" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/244900000000?text=Olá! Gostaria de saber mais sobre os seus serviços." target="_blank" rel="noopener noreferrer">
                   WhatsApp
                 </a>
               </Button>

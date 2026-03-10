@@ -5,8 +5,8 @@ import { MapPin, MessageCircle, Mail, Instagram, ExternalLink, Send } from "luci
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Contato | Isaias M Studio",
-  description: "Entre em contato com Isaias M Studio para serviços de design gráfico e videomaker em Luanda, Angola.",
+  title: "Contato | I.M CRIATIVE",
+  description: "Entre em contato com I.M CRIATIVE para serviços de design gráfico e videomaker em Huambo, Angola.",
 }
 
 const contactMethods = [
@@ -14,29 +14,22 @@ const contactMethods = [
     icon: MessageCircle,
     title: "WhatsApp",
     value: "+244 900 000 000",
-    href: "https://wa.me/244900000000",
+    href: "https://wa.me/244900000000?text=Olá! Gostaria de saber mais sobre os seus serviços.",
     description: "Resposta rápida em horário comercial",
   },
   {
     icon: Mail,
     title: "Email",
-    value: "contato@isaiasms.com",
-    href: "mailto:contato@isaiasms.com",
+    value: "contato@imcriative.com",
+    href: "mailto:contato@imcriative.com",
     description: "Para propostas e orçamentos detalhados",
   },
   {
     icon: Instagram,
     title: "Instagram",
-    value: "@isaiasms",
-    href: "https://instagram.com/isaiasms",
+    value: "@imcriative",
+    href: "https://instagram.com/imcriative",
     description: "Acompanhe meus trabalhos recentes",
-  },
-  {
-    icon: ExternalLink,
-    title: "Behance",
-    value: "behance.net/isaiasms",
-    href: "https://behance.net/isaiasms",
-    description: "Portfólio completo e cases",
   },
 ]
 
@@ -77,7 +70,7 @@ export default function ContatoPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-foreground mb-1">Localização</h3>
-                  <p className="text-muted-foreground">Luanda, Angola</p>
+                  <p className="text-muted-foreground">Huambo, Angola</p>
                 </div>
               </div>
               

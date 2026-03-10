@@ -10,9 +10,8 @@ const quickLinks = [
 ]
 
 const socialLinks = [
-  { href: "https://instagram.com/isaiasms", icon: Instagram, label: "Instagram" },
-  { href: "https://behance.net/isaiasms", icon: ExternalLink, label: "Behance" },
-  { href: "mailto:contato@isaiasms.com", icon: Mail, label: "Email" },
+  { href: "https://instagram.com/imcriative", icon: Instagram, label: "Instagram" },
+  { href: "mailto:contato@imcriative.com", icon: Mail, label: "Email" },
 ]
 
 export function Footer() {
@@ -23,10 +22,10 @@ export function Footer() {
           {/* Brand */}
           <div>
             <h3 className="text-xl font-serif font-bold text-foreground mb-4">
-              Isaias M <span className="text-primary">Studio</span>
+              I.M <span className="text-primary">CRIATIVE</span>
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Designer gráfico e videomaker em Luanda, Angola. Transformando ideias em design e vídeo que destacam marcas.
+              Isaias Miudo creative – Designer gráfico e videomaker em Huambo, Angola. Transformando ideias em design e vídeo que destacam marcas.
             </p>
           </div>
 
@@ -73,7 +72,7 @@ export function Footer() {
 
         <div className="border-t border-border mt-8 pt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            {new Date().getFullYear()} Isaias M Studio. Todos os direitos reservados.
+            {new Date().getFullYear()} I.M CRIATIVE – Isaias Miudo creative. Todos os direitos reservados.
           </p>
         </div>
       </div>
