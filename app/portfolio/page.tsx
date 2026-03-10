@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer"
 import { ContactCtaSection } from "@/components/sections/contact-cta"
 import { useState } from "react"
 import { X } from "lucide-react"
-import Image from "next/image"
+import Image from "https://www.instagram.com/miudo_creative/p/DVrK31ljZ9-/"
 
 const categories = [
   { id: "all", name: "Todos" },
@@ -37,7 +37,7 @@ const projects = [
     category: "design",
     description: "Design de flyer e cartazes para evento musical em Huambo.",
     tags: ["Flyer", "Cartaz", "Evento"],
-    image: "/portfolio/project-3.jpg",
+    image: "/vercel/share/v0-project/public/portfolio/lays 2.jpg",
   },
   {
     id: 4,
@@ -45,7 +45,7 @@ const projects = [
     category: "videos",
     description: "Edição de vídeo promocional para loja de moda feminina.",
     tags: ["Edição", "Promocional", "Moda"],
-    image: "/portfolio/project-4.jpg",
+    image: "/vercel/share/v0-project/public/portfolio/lays 2.jpg",
   },
   {
     id: 5,
@@ -125,7 +125,7 @@ export default function PortfolioPage() {
   return (
     <main className="min-h-screen bg-background">
       <Navbar />
-      
+
       {/* Hero Section */}
       <section className="pt-32 pb-16 bg-background">
         <div className="container mx-auto px-6">
@@ -140,7 +140,7 @@ export default function PortfolioPage() {
           </div>
         </div>
       </section>
-      
+
       {/* Portfolio Gallery */}
       <section className="py-16 bg-card">
         <div className="container mx-auto px-6">
@@ -150,11 +150,10 @@ export default function PortfolioPage() {
               <button
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
-                className={`px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${
-                  activeCategory === category.id
-                    ? "bg-primary text-primary-foreground"
-                    : "bg-secondary text-muted-foreground hover:bg-secondary/80 hover:text-foreground"
-                }`}
+                className={`px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${activeCategory === category.id
+                  ? "bg-primary text-primary-foreground"
+                  : "bg-secondary text-muted-foreground hover:bg-secondary/80 hover:text-foreground"
+                  }`}
               >
                 {category.name}
               </button>
@@ -176,7 +175,7 @@ export default function PortfolioPage() {
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                
+
                 {/* Hover Overlay */}
                 <div className="absolute inset-0 bg-background/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
                   <span className="text-primary text-xs uppercase tracking-wider mb-2">
@@ -189,7 +188,7 @@ export default function PortfolioPage() {
                     {project.description}
                   </p>
                 </div>
-                
+
                 {/* Category badge */}
                 <div className="absolute top-4 left-4 px-3 py-1 bg-background/80 backdrop-blur-sm rounded-full">
                   <span className="text-xs text-muted-foreground">
@@ -204,11 +203,11 @@ export default function PortfolioPage() {
 
       {/* Project Modal */}
       {selectedProject && (
-        <div 
+        <div
           className="fixed inset-0 z-50 bg-background/95 backdrop-blur-sm flex items-center justify-center p-6"
           onClick={() => setSelectedProject(null)}
         >
-          <div 
+          <div
             className="bg-card border border-border rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-auto"
             onClick={(e) => e.stopPropagation()}
           >
@@ -222,14 +221,14 @@ export default function PortfolioPage() {
                   {selectedProject.title}
                 </h3>
               </div>
-              <button 
+              <button
                 onClick={() => setSelectedProject(null)}
                 className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-secondary/80 transition-colors"
               >
                 <X size={20} />
               </button>
             </div>
-            
+
             {/* Modal Content */}
             <div className="p-6">
               {/* Project Image */}
@@ -241,12 +240,12 @@ export default function PortfolioPage() {
                   className="object-cover"
                 />
               </div>
-              
+
               {/* Description */}
               <p className="text-muted-foreground leading-relaxed mb-6">
                 {selectedProject.description}
               </p>
-              
+
               {/* Tags */}
               <div className="flex flex-wrap gap-2">
                 {selectedProject.tags.map((tag) => (
@@ -262,7 +261,7 @@ export default function PortfolioPage() {
           </div>
         </div>
       )}
-      
+
       <ContactCtaSection />
       <Footer />
     </main>
